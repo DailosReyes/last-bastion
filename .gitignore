@@ -1,0 +1,14 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Exportaciones compiladas (.exe, .apk)
+build/
+export/
+*.exe
+*.apk
+*.aab
+
+# Archivos de credenciales locales
+.env
+secrets.gd
